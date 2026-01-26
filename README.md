@@ -1,4 +1,5 @@
 # 🛒 Blinkit Commerce Insights – Excel
+![Blinkit Data Analysis Report](https://github.com/MadhurDwivedi/Blinkit_Commerce_Insights_Excel/blob/main/Blinkit%20Data%20Analysis%20Report.png)
 ## 📌 Project Objective
 The objective of this project is to conduct a comprehensive analysis of Blinkit’s sales performance, customer satisfaction, and inventory distribution using Microsoft Excel.
 
